@@ -21,3 +21,5 @@ I have a background in physics, engineering, and quantatative analysis.
 I'm curious by nature to learn why things work in the world around me, so if an idea fascinates me I have the skills and inclination to figure it out.
 
 My main tech stack at the moment is Python, TypeScript, Bash, and C++.
+
+Currently I am building a Black-Scholes options pricer in Python, and a LTSM Markov chain model of social behaviors in Python.
