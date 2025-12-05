@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm Jonathan, a senior SDET (software development engineer in test) on the foothills of the Wasatch Mountains in Utah.
+
+I have a background in physics, engineering, and quantatative analysis.
+
+I'm curious by nature to learn why things work in the world around me, so if an idea fascinates me I have the skills and inclination to figure it out.
+
+My main tech stack at the moment is Python, TypeScript, Bash, and C++.
