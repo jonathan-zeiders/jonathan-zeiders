@@ -14,12 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-I'm Jonathan, a senior SDET (software development engineer in test) on the foothills of the Wasatch Mountains in Utah.
+I'm Jonathan, a software engineer and quant in Utah.
 
-I have a background in physics, engineering, and quantatative analysis.
+I have a background in quantatative analysis, physics, and computer engineering.
 
 I'm curious by nature to learn why things work in the world around me, so if an idea fascinates me I have the skills and inclination to figure it out.
 
-My main tech stack at the moment is Python, TypeScript, Bash, and C++.
+My main tech stack is Python, TypeScript, Bash, and C++.
 
-Currently I am building a Black-Scholes options pricer in Python, and a LTSM Markov chain model of social behaviors in Python.
+Currently I am building several quantitative models and tools, including a Black-Scholes options pricer in Python.
